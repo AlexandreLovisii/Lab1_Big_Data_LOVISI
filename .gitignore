@@ -11,3 +11,5 @@ target/
 dbt_packages/
 logs/
 *.duckdb
+users.csv
+orders.csv
